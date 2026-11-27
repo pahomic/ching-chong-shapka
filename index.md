@@ -120,6 +120,7 @@ BAIC - какой-то очередной ноунейм, земля пухом 
 - JAC J7 - отзыв https://clck. ru/3G8umD
 - Jaecoo J7
 - Jaecoo J8
+- Jetour T2
 - Kaiyi X3
 - Lixiang L7
 - Omoda C5
